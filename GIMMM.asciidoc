@@ -1,7 +1,7 @@
 # Keywords:
-* * BAL - Business application layer. External process where application messages are processed.
-* * Upstream Messages - Messages originating from an IOS/Android app.
-* * Downstream Messages - Messages originating from a BAL.
+1. BAL - Business application layer. External process where application messages are processed.
+2. Upstream Messages - Messages originating from an IOS/Android app.
+3. Downstream Messages - Messages originating from a BAL.
 
 
 # What the hell is a GIMMM?
