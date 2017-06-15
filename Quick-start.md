@@ -1,10 +1,6 @@
 # Quick Start
-Step 1: git clone 
-The project has 2 git submodules inside it:
-1. GIMMM
-2. GIMMMLIB
-GIMMM is the session layer implementation of the XMPP FCM App server. It's main job is to handle all non business specific messaging with the FCM connection server like heartbeat, control messages etc along with passing the application messages to the business layer. 
-
-
-Step 2: Update the 'config.ini' in the GIMMM submodule.
-
+Step 1: cd [some directory]
+Step 2: mkdir GIMMMCLIENT
+Step 3: cd GIMMMCLIENT
+Step 4: git clone --recursive git@github.com:rajeshkhumanthem/GIMMMCLIENT.git
+        GIMMMCLIENT contains 2 git submodules GIMMM & GIMMMLIB. The recursive option will fetch both the submodules.
