@@ -1,6 +1,7 @@
-# Quick Start
+# Introduction
+The quick start assumes that you already have an IOS/Android app ready. It also assumes that you already have a Firebase project setup and have tested the app using the 'notification' feature from the firebase console.
 
-## Creating a project using the Firebase console.
+## Parameters you need from the Firebase project settings. 
 Consult firebase documentation on how to create a project. Once created, you will need the following parameters from under the `Cloud Messaging` tab under `Project settings`.
 
 * Server Key.
