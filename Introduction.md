@@ -1,4 +1,5 @@
-# Keywords:
+# Common Keywords:
+Following are common keywords that are used throughout the documentation.
 1. ****BAL****: Business application layer. External process where application messages are processed.
 2. ****Upstream Messages****: Messages originating from an IOS/Android app.
 3. ****Downstream Messages****: Messages originating from a BAL.
