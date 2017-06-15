@@ -1,1 +1,1 @@
-[[Test]]
+[QuickStart](https://github.com/rajeshkhumanthem/GIMMM/wiki/Quick-Start)
