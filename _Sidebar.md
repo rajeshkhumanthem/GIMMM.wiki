@@ -8,7 +8,7 @@
 * [[Basic usage]]
 
 **Advanced usage**
-* [[Configuring Client resources]]
+* [[Strict Message Ordering]]
 
 **FAQ**
 * [[General FAQ]]
