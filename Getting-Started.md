@@ -1,8 +1,11 @@
 # Introduction
-The quick start assumes that you already have an IOS/Android app ready. It also assumes that you already have a Firebase project setup and have tested the app using the 'notification' feature from the firebase console.
+The following quick start assumes that you have:
+  * QT is installed. If not the open source version can be downloaded from (https://www.qt.io/)
+  * An IOS/Android App. 
+  * A Firebase project setup.
 
 ## Parameters you need from the Firebase project settings. 
-Consult firebase documentation on how to create a project. Once created, you will need the following parameters from under the `Cloud Messaging` tab under `Project settings`.
+You will need the following parameters from under the `Cloud Messaging` tab under `Project settings`.
 
 * Server Key.
 * Sender ID.
