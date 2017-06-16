@@ -1,4 +1,16 @@
 # Table Of Contents
-1. [Home](https://github.com/rajeshkhumanthem/GIMMM/wiki)
-2. [QuickStart](https://github.com/rajeshkhumanthem/GIMMM/wiki/Quick-Start)
+**Intro**
+* [[About GIMMM]]
+* [[Who uses GIMMM]]
+
+**Getting started**
+* [[Getting started|Getting started]]
+* [[Basic usage]]
+
+**Advanced usage**
+* [[Configuring Client resources]]
+
+**FAQ**
+* [[General FAQ]]
+
  
