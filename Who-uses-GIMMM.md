@@ -1,4 +1,4 @@
-# What is it used for?
+# Use Cases
 * IOS/ANDROID APP ----> FCM CONNECTION SERVER -----> GIMMM --> GIMMMCLIENT  
 * IOS/ANDROID APP <---- FCM CONNECTION SERVER <----- GIMMM <-- GIMMMCLIENT
    * e.g A flood notification system.
